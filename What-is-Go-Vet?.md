@@ -14,3 +14,5 @@ type Menu struct {
 }
 ```
 Notice that on `ShopID` json tag is missing closing double quote `"` and it's not caught by compiler.
+
+[source](https://golang.org/cmd/vet/)
